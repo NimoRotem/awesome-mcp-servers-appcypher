@@ -353,6 +353,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 > Access to research papers, genetic data, and specialized datasets.
 
+- [IPtorch](https://iptorch.com/free-patent-search-connector) - Free no-key remote MCP server (`https://iptorch.com/mcp/open`) for searching 7.2M full-text US (1976+) and EP (1978+) mechanical patents with claims, citations, and quoted passages.
 - <img src="https://cdn.simpleicons.org/arxiv/B31B1B" height="14"/> [ArXiv](https://github.com/blazickjp/arxiv-mcp-server) - Search ArXiv research papers
 - <img src="https://api.iconify.design/mdi:dna.svg?color=%23E34234" height="14"/> [Ancestry](https://github.com/reeeeemo/ancestry-mcp) - Read .ged files and genetic data
 - <img src="https://probe.dev/favicon.ico" height="14"/> [Probe.dev](https://mcp.probe.dev) - Professional media analysis and validation MCP server with FFprobe, MediaInfo, and comprehensive reporting capabilities
